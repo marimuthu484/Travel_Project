@@ -1,0 +1,60 @@
+/* Booking form styles */
+.booking-form-container {
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.booking-form {
+  display: flex;
+  gap: 30px;
+}
+
+.map-section {
+  flex: 1;
+  min-width: 400px;
+}
+
+.form-section {
+  flex: 0 0 300px;
+}
+
+.vehicle-select,
+.datetime-input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  background-color: white;
+}
+
+.submit-button {
+  width: 100%;
+  background-color: #4CAF50;
+  color: white;
+  padding: 15px;
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 20px;
+}
+
+.submit-button:hover:not(:disabled) {
+  background-color: #45a049;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .booking-form {
+    flex-direction: column;
+  }
+  
+  .map-section {
+    min-width: auto;
+  }
+  
+  .form-section {
+    flex: 1;
+  }
+}
